@@ -1,0 +1,71 @@
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/container.css");
+
+body {
+  margin: 0;
+  background-color: #f5f7f2;
+  color: #2f3a32;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.container {
+  width: 900px;
+  margin: 40px auto;
+}
+
+.card-white {
+  background-color: white;
+  padding: 40px;
+  margin: 25px 0;
+  text-align: center;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+h1, h2, h3 {
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: #47634f;
+  font-size: 28px;
+}
+
+h3 {
+  color: #2f3a32;
+}
+
+a {
+  color: #6c9a6b;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #3f6b47;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline li {
+  display: inline;
+  margin: 12px;
+}
+
+.list-inline i {
+  font-size: 36px;
+}
+
+@media (max-width: 900px) {
+  .container {
+    width: 90%;
+  }
+}
